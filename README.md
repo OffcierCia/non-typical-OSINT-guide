@@ -399,6 +399,7 @@ When I was young we played «5 steps till Ragnarok» - the goal was to find the 
 - [Fascinating Search Engines That Search for Faces](https://www.makeuseof.com/tag/3-fascinating-search-engines-search-faces/)
 - [Future of OSINT: People Searching with ChatGPT](https://dorksearch.com/blog/future-of-osint-people-searching/)
 - [Geolocation: At The Retail Park](https://nixintel.info/osint/geolocation-at-the-retail-park/)
+- [Cedar Run Church: historical map geolocation (H1DR4)](https://h1dr4.dev/cases/read?type=dossier&id=fe7f5dde-694e-4271-a45e-4bacc1019b62&tip=798) - Free Bellingcat challenge walkthrough comparing a battlefield map with a modern road map. Includes the solution.
 
 **Tools (AI, ChatGPT, ML, Others):**
 
