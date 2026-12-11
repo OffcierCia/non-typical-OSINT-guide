@@ -354,6 +354,7 @@ Once you can distinguish the information, sort it out then the next thing you ca
 - [osintframework.com](https://osintframework.com)
 - [OSINT At Home YouTube Playlist](https://www.youtube.com/playlist?list=PLrFPX1Vfqk3ehZKSFeb9pVIHqxqrNW8Sy)
 - [myosint.training](https://www.myosint.training/)
+- [Does HTTP 200 mean a username exists?](https://www.myosintapp.com/research/#http-status) - A free exercise using saved GitLab responses and a downloadable CSV to practice verifying public profile leads.
 - [Awesome Cyber Skills](https://github.com/joe-shenouda/awesome-cyber-skills)
 - [Awesome Maps](https://github.com/simsieg/awesome-maps)
 
