@@ -406,6 +406,7 @@ When I was young we played «5 steps till Ragnarok» - the goal was to find the 
 
 - [OSINT Tools Map](https://metaosint.github.io/chart)
 - [Sherlock](https://github.com/sherlock-project/sherlock)
+- [UserSearch](https://usersearch.com/) - Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.
 - [gpt.censys.io](https://gpt.censys.io/)
 - [ChatGeoPT](https://github.com/earth-genome/ChatGeoPT)
 - [ChatGPT for OSINT: Example](https://t.me/osintkanal/2009) | Tip: Use [deepl.com](https://www.deepl.com/translator)
