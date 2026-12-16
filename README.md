@@ -652,6 +652,7 @@ I would see it as learning a foreign language. Okay, you have learned it and com
 - [GVision](https://github.com/GONZOsint/gvision?s=35)
 - [geohints.com](https://geohints.com/)
 - [Social Media OSINT Tools Collection](https://github.com/osintambition/Social-Media-OSINT-Tools-Collection)
+- [netapi.com/datasets-all-domains](https://netapi.com/datasets-all-domains/)
 
 **Specific (to be updated):**
 
