@@ -509,6 +509,7 @@ Join communities, of course and chat, chat! Below I've only mentioned English-sp
 - [OSINT-Related Games - Reddit](https://www.reddit.com/r/OSINT/comments/i62fhp/osint_related_games/)
 - [The 10 best location-based games](https://www.digitaltrends.com/gaming/best-location-based-gps-games/)
 - [7 Geolocation Games to Get You Exploring the Outdoors](https://www.samsung.com/uk/explore/entertainment/7-geolocation-games-to-get-you-exploring-the-outdoors/)
+- [Daily Japan Tea Map Quiz](https://www.prefecturestea.com/daily-japan-tea-map-quiz) — Free, no-signup daily Japanese prefecture geolocation puzzle using distance (km), compass bearings, and regional clues across 19 tea-growing prefectures
 - [Location-based game](https://en.wikipedia.org/wiki/Location-based_game)
 - [What is a Fox Hunt in Ham Radio?](https://hamradioplanet.com/what-is-a-fox-hunt-in-ham-radio/)
 - [9 Virtual Games to Play When You Can't Be Together](https://www.realsimple.com/work-life/entertainment/virtual-games)
