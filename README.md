@@ -652,6 +652,9 @@ I would see it as learning a foreign language. Okay, you have learned it and com
 - [GVision](https://github.com/GONZOsint/gvision?s=35)
 - [geohints.com](https://geohints.com/)
 - [Social Media OSINT Tools Collection](https://github.com/osintambition/Social-Media-OSINT-Tools-Collection)
+- [TracePoint](https://kluter.github.io/TracePoint/) - Locates where a photo was taken by matching landmarks to the map.
+- [ShadowFinder Web](https://kluter.github.io/ShadowFinder-Web/) - Browser port of Bellingcat's ShadowFinder.
+- [SiliconAperture](https://kluter.github.io/SiliconAperture/) - Measures an object's size or distance from a single photo.
 
 **Specific (to be updated):**
 
